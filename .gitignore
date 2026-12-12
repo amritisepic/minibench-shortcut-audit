@@ -1,0 +1,8 @@
+upstream/
+outputs/
+__pycache__/
+*.safetensors
+.venv/
+blind_benchmark/items.jsonl
+blind_benchmark/build_report.json
+blind_benchmark/my_*

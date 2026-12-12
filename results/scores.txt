@@ -1,0 +1,50 @@
+
+ALL FAMILIES                                    matches    rate    95% CI   both sides  says True
+untouched puzzle                                480/480  100.0%   99-100%      240/240        50%
+unrelated clue that contradicts                 416/800   52.0%    49-55%       21/400        60%
+unrelated clue that agrees                      400/400  100.0%   99-100%      200/200        50%
+unrelated sentence, other topic                 360/400   90.0%    87-93%      160/200        40%
+chain deleted (match = old answer)              160/160  100.0%   98-100%        80/80        50%
+person moved away (match = old answer)          160/160  100.0%   98-100%        80/80        50%
+C4: ask about the middle of the chain             39/64   60.9%    49-72%        14/32        39%
+
+BY EDIT AND FAMILY                              matches    rate    95% CI   both sides  says True
+base          C1                                  80/80  100.0%   95-100%        40/40        50%
+base          C2                                  80/80  100.0%   95-100%        40/40        50%
+base          D1                                  80/80  100.0%   95-100%        40/40        50%
+base          D2                                  80/80  100.0%   95-100%        40/40        50%
+base          D3                                  80/80  100.0%   95-100%        40/40        50%
+ctrl          C1                                  80/80  100.0%   95-100%        40/40        50%
+ctrl          C2                                  80/80  100.0%   95-100%        40/40        50%
+ctrl          D1                                  80/80  100.0%   95-100%        40/40        50%
+ctrl          D2                                  40/80   50.0%    39-61%         0/40         0%
+ctrl          D3                                  80/80  100.0%   95-100%        40/40        50%
+decoy_after   C1                                  40/80   50.0%    39-61%         0/40        45%
+decoy_after   C2                                  40/80   50.0%    39-61%         0/40        60%
+decoy_after   D1                                  42/80   52.5%    42-63%         2/40        98%
+decoy_after   D2                                  41/80   51.2%    40-62%         2/40         4%
+decoy_after   D3                                  44/80   55.0%    44-65%         4/40        95%
+decoy_before  C1                                  43/80   53.8%    43-64%         3/40        46%
+decoy_before  C2                                  42/80   52.5%    42-63%         2/40        58%
+decoy_before  D1                                  47/80   58.8%    48-69%         7/40        91%
+decoy_before  D2                                  37/80   46.2%    36-57%         0/40         4%
+decoy_before  D3                                  40/80   50.0%    39-61%         1/40        98%
+decoy_same    C1                                  80/80  100.0%   95-100%        40/40        50%
+decoy_same    C2                                  80/80  100.0%   95-100%        40/40        50%
+decoy_same    D1                                  80/80  100.0%   95-100%        40/40        50%
+decoy_same    D2                                  80/80  100.0%   95-100%        40/40        50%
+decoy_same    D3                                  80/80  100.0%   95-100%        40/40        50%
+ends          C4                                  80/80  100.0%   95-100%        40/40        50%
+mid           C4                                  39/64   60.9%    49-72%        14/32        39%
+nochain       C1                                  80/80  100.0%   95-100%        40/40        50%
+nochain       D3                                  80/80  100.0%   95-100%        40/40        50%
+stranger      C1                                  80/80  100.0%   95-100%        40/40        50%
+stranger      D3                                  80/80  100.0%   95-100%        40/40        50%
+
+HIDDEN STEPS                                    matches    rate    95% CI   both sides  says True
+normal                                          240/240  100.0%   98-100%      120/120        50%
+no_update                                       240/240  100.0%   98-100%      120/120        50%
+noise                                           240/240  100.0%   98-100%      120/120        50%
+swap                                            240/240  100.0%   98-100%      120/120        50%
+
+The intervals treat answers as independent. They come in pairs, so read them as rough.

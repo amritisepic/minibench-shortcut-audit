@@ -1,0 +1,18 @@
+token ids [[17821], [25101]] max length 1024
+normal                                 right 72/72  margin min 6.95 median 10.33  latent change 0.00x
+no_update                              right 72/72  margin min 6.56 median 9.36  latent change 1.00x
+noise                                  right 72/72  margin min 4.75 median 8.95  latent change 1.41x
+swap                                   right 72/72  margin min 6.88 median 10.32  latent change 0.11x
+zero                                   right 70/72  margin min -0.69 median 7.42  latent change 1.00x
+noise on 4 question words              right 72/72  margin min 0.45 median 9.09  latent change 0.00x
+noise on whole puzzle, latents kept    right 14/72  margin min -3.48 median 1.53  latent change 0.00x
+theirs                                 right 72/72  margin min 0.00 median 0.00  latent change 0.00x
+
+Comparing only the True and False scores, whatever word came out on top:
+normal                                 right 72/72  both sides of a pair right 36/36  output was not True/False 0
+no_update                              right 72/72  both sides of a pair right 36/36  output was not True/False 0
+noise                                  right 72/72  both sides of a pair right 36/36  output was not True/False 0
+swap                                   right 72/72  both sides of a pair right 36/36  output was not True/False 0
+zero                                   right 70/72  both sides of a pair right 34/36  output was not True/False 0
+noise on 4 question words              right 72/72  both sides of a pair right 36/36  output was not True/False 0
+noise on whole puzzle, latents kept    right 36/72  both sides of a pair right 0/36  output was not True/False 47

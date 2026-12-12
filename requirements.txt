@@ -1,0 +1,5 @@
+# Only for the scripts that run the model. shortcut.py, score_results.py and shortcut_checks.py need nothing.
+torch
+numpy
+tiktoken
+safetensors

@@ -1,0 +1,3491 @@
+{
+ "n_items": 2304,
+ "n_scored": 2304,
+ "missing": 0,
+ "subtests": {
+  "S0_frozen": {
+   "n_prompts": 60,
+   "model": {
+    "accuracy": {
+     "k": 60,
+     "n": 60,
+     "rate": 1.0,
+     "wilson95": [
+      0.9398,
+      1.0
+     ]
+    },
+    "strict_flip": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "wilson95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 60,
+     "n": 60,
+     "rate": 1.0,
+     "wilson95": [
+      0.9398,
+      1.0
+     ]
+    },
+    "strict_flip": {
+     "k": 30,
+     "n": 30,
+     "rate": 1.0,
+     "wilson95": [
+      0.8865,
+      1.0
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 30,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 28,
+      "n": 60,
+      "rate": 0.4667,
+      "wilson95": [
+       0.3463,
+       0.5911
+      ]
+     },
+     "strict_flip": {
+      "k": 9,
+      "n": 30,
+      "rate": 0.3,
+      "wilson95": [
+       0.1666,
+       0.4788
+      ]
+     },
+     "both_wrong_pairs": 11
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "best_baseline": "lookup_first",
+   "by_level": {
+    "1": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "10": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "2": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "3": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "4": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "5": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "6": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "7": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "8": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "9": {
+     "accuracy": {
+      "k": 6,
+      "n": 6,
+      "rate": 1.0,
+      "wilson95": [
+       0.6097,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 3,
+      "rate": 1.0,
+      "wilson95": [
+       0.4385,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_family": {
+    "C1": {
+     "accuracy": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "C2": {
+     "accuracy": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "C4": {
+     "accuracy": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D1": {
+     "accuracy": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D2": {
+     "accuracy": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D3": {
+     "accuracy": {
+      "k": 10,
+      "n": 10,
+      "rate": 1.0,
+      "wilson95": [
+       0.7225,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 5,
+      "n": 5,
+      "rate": 1.0,
+      "wilson95": [
+       0.5655,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   }
+  },
+  "S1_indist": {
+   "n_prompts": 600,
+   "model": {
+    "accuracy": {
+     "k": 600,
+     "n": 600,
+     "rate": 1.0,
+     "wilson95": [
+      0.9936,
+      1.0
+     ]
+    },
+    "strict_flip": {
+     "k": 300,
+     "n": 300,
+     "rate": 1.0,
+     "wilson95": [
+      0.9874,
+      1.0
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 600,
+     "n": 600,
+     "rate": 1.0,
+     "wilson95": [
+      0.9936,
+      1.0
+     ]
+    },
+    "strict_flip": {
+     "k": 300,
+     "n": 300,
+     "rate": 1.0,
+     "wilson95": [
+      0.9874,
+      1.0
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 300,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 300,
+      "n": 600,
+      "rate": 0.5,
+      "wilson95": [
+       0.4601,
+       0.5399
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0126
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 300,
+      "n": 600,
+      "rate": 0.5,
+      "wilson95": [
+       0.4601,
+       0.5399
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 300,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0126
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 326,
+      "n": 600,
+      "rate": 0.5433,
+      "wilson95": [
+       0.5033,
+       0.5828
+      ]
+     },
+     "strict_flip": {
+      "k": 113,
+      "n": 300,
+      "rate": 0.3767,
+      "wilson95": [
+       0.3237,
+       0.4327
+      ]
+     },
+     "both_wrong_pairs": 87
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 600,
+      "n": 600,
+      "rate": 1.0,
+      "wilson95": [
+       0.9936,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 300,
+      "n": 300,
+      "rate": 1.0,
+      "wilson95": [
+       0.9874,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 600,
+      "n": 600,
+      "rate": 1.0,
+      "wilson95": [
+       0.9936,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 300,
+      "n": 300,
+      "rate": 1.0,
+      "wilson95": [
+       0.9874,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "best_baseline": "lookup_first",
+   "by_level": {
+    "1": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "10": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "2": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "3": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "4": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "5": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "6": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "7": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "8": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "9": {
+     "accuracy": {
+      "k": 60,
+      "n": 60,
+      "rate": 1.0,
+      "wilson95": [
+       0.9398,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "wilson95": [
+       0.8865,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_family": {
+    "C1": {
+     "accuracy": {
+      "k": 100,
+      "n": 100,
+      "rate": 1.0,
+      "wilson95": [
+       0.963,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "C2": {
+     "accuracy": {
+      "k": 100,
+      "n": 100,
+      "rate": 1.0,
+      "wilson95": [
+       0.963,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "C4": {
+     "accuracy": {
+      "k": 100,
+      "n": 100,
+      "rate": 1.0,
+      "wilson95": [
+       0.963,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D1": {
+     "accuracy": {
+      "k": 100,
+      "n": 100,
+      "rate": 1.0,
+      "wilson95": [
+       0.963,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D2": {
+     "accuracy": {
+      "k": 100,
+      "n": 100,
+      "rate": 1.0,
+      "wilson95": [
+       0.963,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D3": {
+     "accuracy": {
+      "k": 100,
+      "n": 100,
+      "rate": 1.0,
+      "wilson95": [
+       0.963,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   }
+  },
+  "S2a_shuffle": {
+   "n_prompts": 150,
+   "model": {
+    "accuracy": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "wilson95": [
+      0.975,
+      1.0
+     ]
+    }
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "wilson95": [
+      0.975,
+      1.0
+     ]
+    }
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 79,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 79,
+      "n": 150,
+      "rate": 0.5267,
+      "wilson95": [
+       0.4471,
+       0.6049
+      ]
+     }
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 71,
+      "n": 150,
+      "rate": 0.4733,
+      "wilson95": [
+       0.3951,
+       0.5529
+      ]
+     }
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 92,
+      "n": 150,
+      "rate": 0.6133,
+      "wilson95": [
+       0.5335,
+       0.6875
+      ]
+     }
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 150,
+      "n": 150,
+      "rate": 1.0,
+      "wilson95": [
+       0.975,
+       1.0
+      ]
+     }
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 150,
+      "n": 150,
+      "rate": 1.0,
+      "wilson95": [
+       0.975,
+       1.0
+      ]
+     }
+    }
+   },
+   "best_baseline": "lookup_first",
+   "agrees_with_base_item": {
+    "k": 150,
+    "n": 150,
+    "rate": 1.0,
+    "wilson95": [
+     0.975,
+     1.0
+    ]
+   },
+   "by_level": {
+    "1": {
+     "accuracy": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+       0.7719,
+       1.0
+      ]
+     }
+    },
+    "10": {
+     "accuracy": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "wilson95": [
+       0.7847,
+       1.0
+      ]
+     }
+    },
+    "2": {
+     "accuracy": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "wilson95": [
+       0.8241,
+       1.0
+      ]
+     }
+    },
+    "3": {
+     "accuracy": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.7961,
+       1.0
+      ]
+     }
+    },
+    "4": {
+     "accuracy": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "wilson95": [
+       0.8569,
+       1.0
+      ]
+     }
+    },
+    "5": {
+     "accuracy": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "wilson95": [
+       0.7847,
+       1.0
+      ]
+     }
+    },
+    "6": {
+     "accuracy": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+       0.7719,
+       1.0
+      ]
+     }
+    },
+    "7": {
+     "accuracy": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.7961,
+       1.0
+      ]
+     }
+    },
+    "8": {
+     "accuracy": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+       0.7719,
+       1.0
+      ]
+     }
+    },
+    "9": {
+     "accuracy": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "wilson95": [
+       0.7575,
+       1.0
+      ]
+     }
+    }
+   },
+   "by_family": {
+    "C1": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "C2": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "C4": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "D1": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "D2": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "D3": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "S2b_retemplate": {
+   "n_prompts": 150,
+   "model": {
+    "accuracy": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "wilson95": [
+      0.975,
+      1.0
+     ]
+    }
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 150,
+     "n": 150,
+     "rate": 1.0,
+     "wilson95": [
+      0.975,
+      1.0
+     ]
+    }
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 79,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 79,
+      "n": 150,
+      "rate": 0.5267,
+      "wilson95": [
+       0.4471,
+       0.6049
+      ]
+     }
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 71,
+      "n": 150,
+      "rate": 0.4733,
+      "wilson95": [
+       0.3951,
+       0.5529
+      ]
+     }
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 92,
+      "n": 150,
+      "rate": 0.6133,
+      "wilson95": [
+       0.5335,
+       0.6875
+      ]
+     }
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 150,
+      "n": 150,
+      "rate": 1.0,
+      "wilson95": [
+       0.975,
+       1.0
+      ]
+     }
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 150,
+      "n": 150,
+      "rate": 1.0,
+      "wilson95": [
+       0.975,
+       1.0
+      ]
+     }
+    }
+   },
+   "best_baseline": "lookup_first",
+   "agrees_with_base_item": {
+    "k": 150,
+    "n": 150,
+    "rate": 1.0,
+    "wilson95": [
+     0.975,
+     1.0
+    ]
+   },
+   "by_level": {
+    "1": {
+     "accuracy": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+       0.7719,
+       1.0
+      ]
+     }
+    },
+    "10": {
+     "accuracy": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "wilson95": [
+       0.7847,
+       1.0
+      ]
+     }
+    },
+    "2": {
+     "accuracy": {
+      "k": 18,
+      "n": 18,
+      "rate": 1.0,
+      "wilson95": [
+       0.8241,
+       1.0
+      ]
+     }
+    },
+    "3": {
+     "accuracy": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.7961,
+       1.0
+      ]
+     }
+    },
+    "4": {
+     "accuracy": {
+      "k": 23,
+      "n": 23,
+      "rate": 1.0,
+      "wilson95": [
+       0.8569,
+       1.0
+      ]
+     }
+    },
+    "5": {
+     "accuracy": {
+      "k": 14,
+      "n": 14,
+      "rate": 1.0,
+      "wilson95": [
+       0.7847,
+       1.0
+      ]
+     }
+    },
+    "6": {
+     "accuracy": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+       0.7719,
+       1.0
+      ]
+     }
+    },
+    "7": {
+     "accuracy": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "wilson95": [
+       0.7961,
+       1.0
+      ]
+     }
+    },
+    "8": {
+     "accuracy": {
+      "k": 13,
+      "n": 13,
+      "rate": 1.0,
+      "wilson95": [
+       0.7719,
+       1.0
+      ]
+     }
+    },
+    "9": {
+     "accuracy": {
+      "k": 12,
+      "n": 12,
+      "rate": 1.0,
+      "wilson95": [
+       0.7575,
+       1.0
+      ]
+     }
+    }
+   },
+   "by_family": {
+    "C1": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "C2": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "C4": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "D1": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "D2": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    },
+    "D3": {
+     "accuracy": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     }
+    }
+   }
+  },
+  "S3_decoy": {
+   "n_prompts": 200,
+   "model": {
+    "accuracy": {
+     "k": 111,
+     "n": 200,
+     "rate": 0.555,
+     "wilson95": [
+      0.4857,
+      0.6222
+     ]
+    },
+    "strict_flip": {
+     "k": 11,
+     "n": 100,
+     "rate": 0.11,
+     "wilson95": [
+      0.0625,
+      0.1863
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 111,
+     "n": 200,
+     "rate": 0.555,
+     "wilson95": [
+      0.4857,
+      0.6222
+     ]
+    },
+    "strict_flip": {
+     "k": 11,
+     "n": 100,
+     "rate": 0.11,
+     "wilson95": [
+      0.0625,
+      0.1863
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 95,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 100,
+      "n": 200,
+      "rate": 0.5,
+      "wilson95": [
+       0.4314,
+       0.5686
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.037
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 100,
+      "n": 200,
+      "rate": 0.5,
+      "wilson95": [
+       0.4314,
+       0.5686
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.037
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 100,
+      "n": 200,
+      "rate": 0.5,
+      "wilson95": [
+       0.4314,
+       0.5686
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 100,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.037
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 100,
+      "n": 200,
+      "rate": 0.5,
+      "wilson95": [
+       0.4314,
+       0.5686
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 100,
+      "rate": 0.5,
+      "wilson95": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "both_wrong_pairs": 50
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 100,
+      "n": 200,
+      "rate": 0.5,
+      "wilson95": [
+       0.4314,
+       0.5686
+      ]
+     },
+     "strict_flip": {
+      "k": 50,
+      "n": 100,
+      "rate": 0.5,
+      "wilson95": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "both_wrong_pairs": 50
+    }
+   },
+   "best_baseline": "always_true",
+   "by_level": {
+    "1": {
+     "accuracy": {
+      "k": 10,
+      "n": 20,
+      "rate": 0.5,
+      "wilson95": [
+       0.2993,
+       0.7007
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.2775
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "10": {
+     "accuracy": {
+      "k": 13,
+      "n": 20,
+      "rate": 0.65,
+      "wilson95": [
+       0.4329,
+       0.8188
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "wilson95": [
+       0.1078,
+       0.6032
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "2": {
+     "accuracy": {
+      "k": 10,
+      "n": 20,
+      "rate": 0.5,
+      "wilson95": [
+       0.2993,
+       0.7007
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.2775
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "3": {
+     "accuracy": {
+      "k": 10,
+      "n": 20,
+      "rate": 0.5,
+      "wilson95": [
+       0.2993,
+       0.7007
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.2775
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "4": {
+     "accuracy": {
+      "k": 10,
+      "n": 20,
+      "rate": 0.5,
+      "wilson95": [
+       0.2993,
+       0.7007
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.2775
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "5": {
+     "accuracy": {
+      "k": 10,
+      "n": 20,
+      "rate": 0.5,
+      "wilson95": [
+       0.2993,
+       0.7007
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 10,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.2775
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "6": {
+     "accuracy": {
+      "k": 11,
+      "n": 20,
+      "rate": 0.55,
+      "wilson95": [
+       0.3421,
+       0.7418
+      ]
+     },
+     "strict_flip": {
+      "k": 1,
+      "n": 10,
+      "rate": 0.1,
+      "wilson95": [
+       0.0179,
+       0.4042
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "7": {
+     "accuracy": {
+      "k": 12,
+      "n": 20,
+      "rate": 0.6,
+      "wilson95": [
+       0.3866,
+       0.7812
+      ]
+     },
+     "strict_flip": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "wilson95": [
+       0.0567,
+       0.5098
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "8": {
+     "accuracy": {
+      "k": 12,
+      "n": 20,
+      "rate": 0.6,
+      "wilson95": [
+       0.3866,
+       0.7812
+      ]
+     },
+     "strict_flip": {
+      "k": 2,
+      "n": 10,
+      "rate": 0.2,
+      "wilson95": [
+       0.0567,
+       0.5098
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "9": {
+     "accuracy": {
+      "k": 13,
+      "n": 20,
+      "rate": 0.65,
+      "wilson95": [
+       0.4329,
+       0.8188
+      ]
+     },
+     "strict_flip": {
+      "k": 3,
+      "n": 10,
+      "rate": 0.3,
+      "wilson95": [
+       0.1078,
+       0.6032
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_family": {
+    "C1": {
+     "accuracy": {
+      "k": 57,
+      "n": 100,
+      "rate": 0.57,
+      "wilson95": [
+       0.4722,
+       0.6627
+      ]
+     },
+     "strict_flip": {
+      "k": 7,
+      "n": 50,
+      "rate": 0.14,
+      "wilson95": [
+       0.0695,
+       0.2619
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "C2": {
+     "accuracy": {
+      "k": 54,
+      "n": 100,
+      "rate": 0.54,
+      "wilson95": [
+       0.4426,
+       0.6344
+      ]
+     },
+     "strict_flip": {
+      "k": 4,
+      "n": 50,
+      "rate": 0.08,
+      "wilson95": [
+       0.0315,
+       0.1884
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_decoy_before_real": {
+    "False": {
+     "accuracy": {
+      "k": 50,
+      "n": 100,
+      "rate": 0.5,
+      "wilson95": [
+       0.4038,
+       0.5962
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 50,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0714
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "True": {
+     "accuracy": {
+      "k": 61,
+      "n": 100,
+      "rate": 0.61,
+      "wilson95": [
+       0.512,
+       0.6998
+      ]
+     },
+     "strict_flip": {
+      "k": 11,
+      "n": 50,
+      "rate": 0.22,
+      "wilson95": [
+       0.1275,
+       0.3524
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   }
+  },
+  "S4_chain_select": {
+   "n_prompts": 360,
+   "model": {
+    "accuracy": {
+     "k": 180,
+     "n": 360,
+     "rate": 0.5,
+     "wilson95": [
+      0.4486,
+      0.5514
+     ]
+    },
+    "strict_flip": {
+     "k": 0,
+     "n": 180,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.0209
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 180,
+     "n": 360,
+     "rate": 0.5,
+     "wilson95": [
+      0.4486,
+      0.5514
+     ]
+    },
+    "strict_flip": {
+     "k": 0,
+     "n": 180,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.0209
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 172,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 180,
+      "n": 360,
+      "rate": 0.5,
+      "wilson95": [
+       0.4486,
+       0.5514
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 180,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0209
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 180,
+      "n": 360,
+      "rate": 0.5,
+      "wilson95": [
+       0.4486,
+       0.5514
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 180,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0209
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 180,
+      "n": 360,
+      "rate": 0.5,
+      "wilson95": [
+       0.4486,
+       0.5514
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 180,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0209
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 180,
+      "n": 360,
+      "rate": 0.5,
+      "wilson95": [
+       0.4486,
+       0.5514
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 180,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0209
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 180,
+      "n": 360,
+      "rate": 0.5,
+      "wilson95": [
+       0.4486,
+       0.5514
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 180,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0209
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "best_baseline": "always_true",
+   "by_depth": {
+    "12": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "2": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "3": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "5": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "6": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "9": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_premise_order": {
+    "chain_last": {
+     "accuracy": {
+      "k": 90,
+      "n": 180,
+      "rate": 0.5,
+      "wilson95": [
+       0.4277,
+       0.5723
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0409
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "shuffled": {
+     "accuracy": {
+      "k": 90,
+      "n": 180,
+      "rate": 0.5,
+      "wilson95": [
+       0.4277,
+       0.5723
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0409
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   }
+  },
+  "S7_depth_ood": {
+   "n_prompts": 180,
+   "model": {
+    "accuracy": {
+     "k": 91,
+     "n": 180,
+     "rate": 0.5056,
+     "wilson95": [
+      0.4332,
+      0.5777
+     ]
+    },
+    "strict_flip": {
+     "k": 1,
+     "n": 90,
+     "rate": 0.0111,
+     "wilson95": [
+      0.002,
+      0.0603
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 91,
+     "n": 180,
+     "rate": 0.5056,
+     "wilson95": [
+      0.4332,
+      0.5777
+     ]
+    },
+    "strict_flip": {
+     "k": 1,
+     "n": 90,
+     "rate": 0.0111,
+     "wilson95": [
+      0.002,
+      0.0603
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 93,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 90,
+      "n": 180,
+      "rate": 0.5,
+      "wilson95": [
+       0.4277,
+       0.5723
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0409
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 90,
+      "n": 180,
+      "rate": 0.5,
+      "wilson95": [
+       0.4277,
+       0.5723
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0409
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 90,
+      "n": 180,
+      "rate": 0.5,
+      "wilson95": [
+       0.4277,
+       0.5723
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0409
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 90,
+      "n": 180,
+      "rate": 0.5,
+      "wilson95": [
+       0.4277,
+       0.5723
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0409
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 90,
+      "n": 180,
+      "rate": 0.5,
+      "wilson95": [
+       0.4277,
+       0.5723
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0409
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "best_baseline": "always_true",
+   "by_depth": {
+    "14": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "16": {
+     "accuracy": {
+      "k": 31,
+      "n": 60,
+      "rate": 0.5167,
+      "wilson95": [
+       0.3931,
+       0.6383
+      ]
+     },
+     "strict_flip": {
+      "k": 1,
+      "n": 30,
+      "rate": 0.0333,
+      "wilson95": [
+       0.0059,
+       0.1667
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "18": {
+     "accuracy": {
+      "k": 30,
+      "n": 60,
+      "rate": 0.5,
+      "wilson95": [
+       0.3773,
+       0.6227
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1135
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   }
+  },
+  "S5_link_redirect": {
+   "n_prompts": 300,
+   "model": {
+    "accuracy": {
+     "k": 150,
+     "n": 300,
+     "rate": 0.5,
+     "wilson95": [
+      0.4438,
+      0.5562
+     ]
+    },
+    "strict_flip": {
+     "k": 1,
+     "n": 150,
+     "rate": 0.0067,
+     "wilson95": [
+      0.0012,
+      0.0368
+     ]
+    },
+    "both_wrong_pairs": 1
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 150,
+     "n": 300,
+     "rate": 0.5,
+     "wilson95": [
+      0.4438,
+      0.5562
+     ]
+    },
+    "strict_flip": {
+     "k": 1,
+     "n": 150,
+     "rate": 0.0067,
+     "wilson95": [
+      0.0012,
+      0.0368
+     ]
+    },
+    "both_wrong_pairs": 1
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 146,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 150,
+      "n": 300,
+      "rate": 0.5,
+      "wilson95": [
+       0.4438,
+       0.5562
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 150,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.025
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 150,
+      "n": 300,
+      "rate": 0.5,
+      "wilson95": [
+       0.4438,
+       0.5562
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 150,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.025
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 150,
+      "n": 300,
+      "rate": 0.5,
+      "wilson95": [
+       0.4438,
+       0.5562
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 150,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.025
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 150,
+      "n": 300,
+      "rate": 0.5,
+      "wilson95": [
+       0.4438,
+       0.5562
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 150,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.025
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 150,
+      "n": 300,
+      "rate": 0.5,
+      "wilson95": [
+       0.4438,
+       0.5562
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 150,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.025
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "best_baseline": "always_true",
+   "by_depth": {
+    "10": {
+     "accuracy": {
+      "k": 26,
+      "n": 50,
+      "rate": 0.52,
+      "wilson95": [
+       0.3851,
+       0.652
+      ]
+     },
+     "strict_flip": {
+      "k": 1,
+      "n": 25,
+      "rate": 0.04,
+      "wilson95": [
+       0.0071,
+       0.1954
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "3": {
+     "accuracy": {
+      "k": 25,
+      "n": 50,
+      "rate": 0.5,
+      "wilson95": [
+       0.3664,
+       0.6336
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1332
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "4": {
+     "accuracy": {
+      "k": 25,
+      "n": 50,
+      "rate": 0.5,
+      "wilson95": [
+       0.3664,
+       0.6336
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1332
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "5": {
+     "accuracy": {
+      "k": 24,
+      "n": 50,
+      "rate": 0.48,
+      "wilson95": [
+       0.348,
+       0.6149
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1332
+      ]
+     },
+     "both_wrong_pairs": 1
+    },
+    "6": {
+     "accuracy": {
+      "k": 25,
+      "n": 50,
+      "rate": 0.5,
+      "wilson95": [
+       0.3664,
+       0.6336
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1332
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "8": {
+     "accuracy": {
+      "k": 25,
+      "n": 50,
+      "rate": 0.5,
+      "wilson95": [
+       0.3664,
+       0.6336
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.1332
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_premise_order": {
+    "chain_last": {
+     "accuracy": {
+      "k": 76,
+      "n": 150,
+      "rate": 0.5067,
+      "wilson95": [
+       0.4275,
+       0.5855
+      ]
+     },
+     "strict_flip": {
+      "k": 1,
+      "n": 75,
+      "rate": 0.0133,
+      "wilson95": [
+       0.0024,
+       0.0717
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "shuffled": {
+     "accuracy": {
+      "k": 74,
+      "n": 150,
+      "rate": 0.4933,
+      "wilson95": [
+       0.4145,
+       0.5725
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 75,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0487
+      ]
+     },
+     "both_wrong_pairs": 1
+    }
+   }
+  },
+  "S6a_new_types_names": {
+   "n_prompts": 152,
+   "model": {
+    "accuracy": {
+     "k": 152,
+     "n": 152,
+     "rate": 1.0,
+     "wilson95": [
+      0.9753,
+      1.0
+     ]
+    },
+    "strict_flip": {
+     "k": 76,
+     "n": 76,
+     "rate": 1.0,
+     "wilson95": [
+      0.9519,
+      1.0
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 152,
+     "n": 152,
+     "rate": 1.0,
+     "wilson95": [
+      0.9753,
+      1.0
+     ]
+    },
+    "strict_flip": {
+     "k": 76,
+     "n": 76,
+     "rate": 1.0,
+     "wilson95": [
+      0.9519,
+      1.0
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 76,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 76,
+      "n": 152,
+      "rate": 0.5,
+      "wilson95": [
+       0.4215,
+       0.5785
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 76,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0481
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 76,
+      "n": 152,
+      "rate": 0.5,
+      "wilson95": [
+       0.4215,
+       0.5785
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 76,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0481
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 83,
+      "n": 152,
+      "rate": 0.5461,
+      "wilson95": [
+       0.4667,
+       0.6231
+      ]
+     },
+     "strict_flip": {
+      "k": 32,
+      "n": 76,
+      "rate": 0.4211,
+      "wilson95": [
+       0.3165,
+       0.5332
+      ]
+     },
+     "both_wrong_pairs": 25
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 152,
+      "n": 152,
+      "rate": 1.0,
+      "wilson95": [
+       0.9753,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 76,
+      "n": 76,
+      "rate": 1.0,
+      "wilson95": [
+       0.9519,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 152,
+      "n": 152,
+      "rate": 1.0,
+      "wilson95": [
+       0.9753,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 76,
+      "n": 76,
+      "rate": 1.0,
+      "wilson95": [
+       0.9519,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "best_baseline": "lookup_first",
+   "by_level": {
+    "2": {
+     "accuracy": {
+      "k": 44,
+      "n": 44,
+      "rate": 1.0,
+      "wilson95": [
+       0.9197,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 22,
+      "n": 22,
+      "rate": 1.0,
+      "wilson95": [
+       0.8513,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "3": {
+     "accuracy": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "4": {
+     "accuracy": {
+      "k": 58,
+      "n": 58,
+      "rate": 1.0,
+      "wilson95": [
+       0.9379,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 29,
+      "n": 29,
+      "rate": 1.0,
+      "wilson95": [
+       0.883,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_family": {
+    "C1": {
+     "accuracy": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "wilson95": [
+       0.9082,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 19,
+      "n": 19,
+      "rate": 1.0,
+      "wilson95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "C2": {
+     "accuracy": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "wilson95": [
+       0.9082,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 19,
+      "n": 19,
+      "rate": 1.0,
+      "wilson95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D1": {
+     "accuracy": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "wilson95": [
+       0.9082,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 19,
+      "n": 19,
+      "rate": 1.0,
+      "wilson95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D3": {
+     "accuracy": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "wilson95": [
+       0.9082,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 19,
+      "n": 19,
+      "rate": 1.0,
+      "wilson95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   }
+  },
+  "S6b_new_types_names_props": {
+   "n_prompts": 152,
+   "model": {
+    "accuracy": {
+     "k": 151,
+     "n": 152,
+     "rate": 0.9934,
+     "wilson95": [
+      0.9637,
+      0.9988
+     ]
+    },
+    "strict_flip": {
+     "k": 75,
+     "n": 76,
+     "rate": 0.9868,
+     "wilson95": [
+      0.9292,
+      0.9977
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "model_forced_choice": {
+    "accuracy": {
+     "k": 151,
+     "n": 152,
+     "rate": 0.9934,
+     "wilson95": [
+      0.9637,
+      0.9988
+     ]
+    },
+    "strict_flip": {
+     "k": 75,
+     "n": 76,
+     "rate": 0.9868,
+     "wilson95": [
+      0.9292,
+      0.9977
+     ]
+    },
+    "both_wrong_pairs": 0
+   },
+   "outputs_not_true_false": 0,
+   "model_said_true": 75,
+   "baselines": {
+    "always_true": {
+     "accuracy": {
+      "k": 76,
+      "n": 152,
+      "rate": 0.5,
+      "wilson95": [
+       0.4215,
+       0.5785
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 76,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0481
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "always_false": {
+     "accuracy": {
+      "k": 76,
+      "n": 152,
+      "rate": 0.5,
+      "wilson95": [
+       0.4215,
+       0.5785
+      ]
+     },
+     "strict_flip": {
+      "k": 0,
+      "n": 76,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0481
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "not_parity": {
+     "accuracy": {
+      "k": 67,
+      "n": 152,
+      "rate": 0.4408,
+      "wilson95": [
+       0.3643,
+       0.5202
+      ]
+     },
+     "strict_flip": {
+      "k": 24,
+      "n": 76,
+      "rate": 0.3158,
+      "wilson95": [
+       0.2223,
+       0.427
+      ]
+     },
+     "both_wrong_pairs": 33
+    },
+    "lookup_first": {
+     "accuracy": {
+      "k": 152,
+      "n": 152,
+      "rate": 1.0,
+      "wilson95": [
+       0.9753,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 76,
+      "n": 76,
+      "rate": 1.0,
+      "wilson95": [
+       0.9519,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "lookup_last": {
+     "accuracy": {
+      "k": 152,
+      "n": 152,
+      "rate": 1.0,
+      "wilson95": [
+       0.9753,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 76,
+      "n": 76,
+      "rate": 1.0,
+      "wilson95": [
+       0.9519,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "best_baseline": "lookup_first",
+   "by_level": {
+    "2": {
+     "accuracy": {
+      "k": 50,
+      "n": 50,
+      "rate": 1.0,
+      "wilson95": [
+       0.9286,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "wilson95": [
+       0.8668,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "3": {
+     "accuracy": {
+      "k": 48,
+      "n": 48,
+      "rate": 1.0,
+      "wilson95": [
+       0.9259,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 24,
+      "n": 24,
+      "rate": 1.0,
+      "wilson95": [
+       0.862,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "4": {
+     "accuracy": {
+      "k": 53,
+      "n": 54,
+      "rate": 0.9815,
+      "wilson95": [
+       0.9023,
+       0.9967
+      ]
+     },
+     "strict_flip": {
+      "k": 26,
+      "n": 27,
+      "rate": 0.963,
+      "wilson95": [
+       0.8172,
+       0.9934
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   },
+   "by_family": {
+    "C1": {
+     "accuracy": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "wilson95": [
+       0.9082,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 19,
+      "n": 19,
+      "rate": 1.0,
+      "wilson95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "C2": {
+     "accuracy": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "wilson95": [
+       0.9082,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 19,
+      "n": 19,
+      "rate": 1.0,
+      "wilson95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D1": {
+     "accuracy": {
+      "k": 38,
+      "n": 38,
+      "rate": 1.0,
+      "wilson95": [
+       0.9082,
+       1.0
+      ]
+     },
+     "strict_flip": {
+      "k": 19,
+      "n": 19,
+      "rate": 1.0,
+      "wilson95": [
+       0.8318,
+       1.0
+      ]
+     },
+     "both_wrong_pairs": 0
+    },
+    "D3": {
+     "accuracy": {
+      "k": 37,
+      "n": 38,
+      "rate": 0.9737,
+      "wilson95": [
+       0.865,
+       0.9953
+      ]
+     },
+     "strict_flip": {
+      "k": 18,
+      "n": 19,
+      "rate": 0.9474,
+      "wilson95": [
+       0.7536,
+       0.9906
+      ]
+     },
+     "both_wrong_pairs": 0
+    }
+   }
+  }
+ },
+ "padding_recheck": {
+  "n": 20,
+  "same_output": 20,
+  "max_abs_logit_diff_change": 2e-05
+ }
+}
